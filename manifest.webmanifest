@@ -1,0 +1,17 @@
+{
+  "name": "말랑연산",
+  "short_name": "말랑연산",
+  "description": "정답 물고기 쪽으로 쓱! 스와이프 연산 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e6f0ed",
+  "theme_color": "#e6f0ed",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
